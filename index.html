@@ -1,0 +1,128 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Prama Bharat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Layout: centered poster after the logo. Cream ground, ink lettering with a headline bar above it, tricolor brush sweep with chakra, one gradient call to action. */
+  :root {
+    --bg: #F5EEE7;
+    --ink: #0F1F2B;
+    --muted: #5C6670;
+    --saffron: #F28C28;
+    --saffron-deep: #D9560B;
+    --green: #2E7D1F;
+    --green-light: #5BA340;
+    --navy: #1B2A6B;
+    --rule: #D9CFC4;
+    --font-display: "Rozha One", "Noto Serif Devanagari", Georgia, serif;
+    --font-body: "Mukta", "Noto Sans Devanagari", system-ui, sans-serif;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background:
+      radial-gradient(48rem 26rem at 100% 0%, rgba(242,140,40,0.22), transparent 62%),
+      radial-gradient(44rem 26rem at 0% 100%, rgba(46,125,31,0.18), transparent 62%),
+      var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    padding-inline: 1.25rem;
+    padding-block: 0;
+    min-height: 100vh;
+  }
+  .bar { height: 6px; margin-inline: -1.25rem; background: linear-gradient(90deg, var(--saffron), #FFFFFF 50%, var(--green)); }
+  main {
+    max-width: 52rem; margin-inline: auto; padding-block: 2.5rem 2.5rem;
+    display: flex; flex-direction: column; align-items: center; gap: 1.75rem; text-align: center;
+  }
+
+  /* brush sweep + chakra */
+  .flag { position: relative; width: min(100%, 30rem); height: clamp(7rem, 26vw, 10rem); }
+  .sweep { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 0;
+    transform: skewY(-6deg);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+            mask-image: linear-gradient(90deg, transparent 0%, #000 22%, #000 78%, transparent 100%); }
+  .sweep i { display: block; flex: 1; }
+  .sweep i:nth-child(1) { background: linear-gradient(90deg, rgba(242,140,40,0), var(--saffron) 30%, var(--saffron-deep)); border-radius: 999px 999px 0 0; }
+  .sweep i:nth-child(2) { background: linear-gradient(90deg, rgba(255,255,255,0), #FFFFFF 30%, #EFE7DE); }
+  .sweep i:nth-child(3) { background: linear-gradient(90deg, rgba(46,125,31,0), var(--green-light) 30%, var(--green)); border-radius: 0 0 999px 999px; }
+  .chakra { position: absolute; left: 50%; top: 50%; width: clamp(3rem, 11vw, 4.25rem); height: auto; translate: -50% -50%; rotate: -6deg; }
+
+  /* wordmark */
+  .wordmark { margin: 0; width: 100%; }
+  .wordmark .top { display: block; height: 6px; background: var(--ink); margin-bottom: 0.2rem; border-radius: 0 0 2px 2px; }
+  .wordmark .word {
+    display: block; font-family: var(--font-display); font-weight: 400; line-height: 1.02;
+    font-size: clamp(4.25rem, 24vw, 11.5rem); letter-spacing: 0.01em;
+    background: linear-gradient(180deg, #0F1F2B 0%, #0F1F2B 55%, #243A52 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .divider { display: flex; align-items: center; gap: 0.9rem; width: min(100%, 26rem); }
+  .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: var(--ink); opacity: 0.55; }
+  .divider b { width: 0.55rem; height: 0.55rem; border: 1.5px solid var(--ink); rotate: 45deg; }
+  .tagline { margin: 0; font-weight: 600; font-size: 0.9375rem; letter-spacing: 0.3em; text-transform: uppercase; }
+  .lede { margin: 0; max-width: 34rem; color: var(--muted); font-size: 1.1875rem; }
+  .lede strong { color: var(--ink); font-weight: 700; }
+
+  .cta {
+    display: flex; justify-content: center; align-items: center; gap: 0.5rem 1rem; flex-wrap: wrap;
+    width: min(100%, 26rem); padding: 1.1rem 1.5rem; text-decoration: none; color: #FFFFFF;
+    font-weight: 700; font-size: 1.125rem; letter-spacing: 0.02em; border-radius: 0.3rem;
+    background: linear-gradient(100deg, var(--saffron-deep) 0%, var(--saffron) 45%, var(--green) 100%);
+    box-shadow: 0 10px 30px -12px rgba(217,86,11,0.55);
+    text-shadow: 0 1px 2px rgba(15,31,43,0.35);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  }
+  .cta .handle { font-weight: 400; opacity: 0.95; }
+  .cta:hover { transform: translateY(-2px); filter: saturate(1.1); box-shadow: 0 14px 34px -12px rgba(46,125,31,0.55); }
+  .cta:focus-visible { outline: 3px solid var(--navy); outline-offset: 4px; }
+
+  footer {
+    width: 100%; border-top: 1px solid var(--rule); padding-top: 1.25rem; margin-top: 0.75rem;
+    font-size: 0.875rem; color: var(--muted);
+  }
+  footer em { font-style: italic; color: var(--ink); }
+  @media (prefers-reduced-motion: reduce) { .cta { transition: none; } .cta:hover { transform: none; } }
+</style>
+
+<div class="bar"></div>
+<main>
+  <div class="flag" aria-hidden="true">
+    <div class="sweep"><i></i><i></i><i></i></div>
+    <svg class="chakra" viewBox="0 0 100 100" fill="none" stroke="#1B2A6B" stroke-width="2.2" stroke-linecap="round">
+      <circle cx="50" cy="50" r="46" stroke-width="4"/>
+      <circle cx="50" cy="50" r="7" fill="#1B2A6B"/>
+      <g>
+        <line x1="50" y1="6" x2="50" y2="94"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(15 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(30 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(45 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(60 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(75 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(90 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(105 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(120 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(135 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(150 50 50)"/>
+        <line x1="50" y1="6" x2="50" y2="94" transform="rotate(165 50 50)"/>
+      </g>
+    </svg>
+  </div>
+
+  <h1 class="wordmark"><span class="top" aria-hidden="true"></span><span class="word">Prama</span></h1>
+  <div class="divider" aria-hidden="true"><b></b></div>
+  <p class="tagline">A Bhārat First Initiative</p>
+  <p class="lede">A nationalist voice on <strong>India's politics, policy and public life.</strong> New posts and updates are on Instagram.</p>
+  <a class="cta" href="https://www.instagram.com/prama.bharat/" target="_blank" rel="noopener noreferrer">
+    <span>Follow on Instagram &#8599;</span>
+    <span class="handle">@prama.bharat</span>
+  </a>
+  <footer>
+    <em>Pramā</em> (प्रमा): Sanskrit for knowledge that is true and verified.
+  </footer>
+</main>
+
+</body></html>
